@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Friend Labels",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "description": "Labels your Facebook friends Keep, Review or Remove and shows a local dashboard. Display only, nothing leaves your browser.",
   "permissions": ["storage", "unlimitedStorage"],
   "background": { "service_worker": "background.js" },
