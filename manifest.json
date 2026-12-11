@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Friend Labels",
   "version": "3.0.1",
-  "description": "Analyses your Facebook friends: Keep / Review / Remove labels, engagement on your posts, protected friends and a full dashboard. Display only.",
+  "description": "Labels your Facebook friends Keep, Review or Remove and shows a local dashboard. Display only, nothing leaves your browser.",
   "permissions": ["storage", "unlimitedStorage"],
   "background": { "service_worker": "background.js" },
   "action": { "default_popup": "popup.html", "default_icon": { "16": "icon16.png", "48": "icon48.png", "128": "icon128.png" } },
